@@ -1,0 +1,11 @@
+occupation,specialization,leads,conversion_pct,group_label
+Working Professional,Operations Management,80,98.8,top 5
+Working Professional,Finance Management,108,95.4,top 5
+Working Professional,Marketing Management,115,91.3,top 5
+Working Professional,Human Resource Management,99,88.9,top 5
+Unemployed,"Banking, Investment And Insurance",220,50.5,top 5
+Unemployed,Travel and Tourism,132,37.9,bottom 5
+Unemployed,Hospitality Management,69,37.7,bottom 5
+Unemployed,International Business,125,36.8,bottom 5
+Unemployed,Retail Management,68,35.3,bottom 5
+Unemployed,E-COMMERCE,72,34.7,bottom 5

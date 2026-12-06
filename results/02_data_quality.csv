@@ -1,0 +1,11 @@
+check_name,value
+rows,9240
+distinct prospect_id,9240
+distinct lead_number,9240
+overall converted (count),3561
+missing lead_source,36
+missing specialization,3380
+missing occupation,2690
+missing city,3669
+missing lead_quality,4767
+missing tags,3353
