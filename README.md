@@ -8,13 +8,23 @@ The CSV is not included here; download it from Kaggle and pass its path to `buil
 This is the same dataset as my [Counsellor Copilot](https://github.com/RuthiKode/counsellor-copilot) project, which
 builds a calibrated model on it. This repo is the SQL side: the questions are answered with queries only.
 
-**Tools:** SQLite (via Python's standard library), plain SQL. No pandas.
+**Tools:** SQLite (via Python's standard library) and plain SQL for the analysis; Excel (built with openpyxl) for the dashboard. No pandas.
 
 ## Run it
 ```
 python build_db.py path/to/Leads.csv     # loads the raw CSV into leads.db
 python run_queries.py                    # runs sql/*.sql, writes results/*.csv and results/all_results.md
+python build_dashboard.py                # needs openpyxl (pip install openpyxl); writes dashboard/Lead_Funnel_Dashboard.xlsx
 ```
+
+## Excel dashboard
+`dashboard/Lead_Funnel_Dashboard.xlsx` turns the query results into a one-page Excel dashboard: KPI tiles (leads,
+enrolled, conversion rate) and five native Excel charts (conversion by source, origin, time on site and counsellor
+tag, plus cumulative gains against random order). Rebuild it with `python build_dashboard.py` after `run_queries.py`.
+It is an Excel dashboard, not a Power BI or Tableau one.
+
+![Conversion by lead source](dashboard/chart_source.png)
+![Cumulative gains](dashboard/chart_cumulative_gains.png)
 
 ## What each query does
 | File | Question | SQL used |
